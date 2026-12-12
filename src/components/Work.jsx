@@ -58,7 +58,10 @@ export default function Work({ onOpen, visits }) {
               <article key={project.id} className="work-card" aria-labelledby={titleId}>
                 <Preview />
                 <div className="work-card-copy">
-                  <p className="work-feature-tags">{t(project.tags)}</p>
+                  <p className="work-feature-tags">
+                    <span>{t(project.tags)}</span>
+                    {project.status && <span className="work-status">{t(project.status)}</span>}
+                  </p>
                   <h3 id={titleId}>{project.name}</h3>
                   <p className="work-summary">{t(project.summary)}</p>
                   <button

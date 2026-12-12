@@ -1476,7 +1476,23 @@ html.is-scroll-locked body {
   line-height: 1.2;
 }
 
-.work-feature-tags { color: #ffdc9d; font-size: .875rem; }
+.work-feature-tags {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 4px 10px;
+  color: #ffdc9d;
+  font-size: .875rem;
+}
+
+.work-status {
+  padding: 2px 9px;
+  border: 1px solid #d9ae69;
+  border-radius: 999px;
+  background: #18152d;
+  color: #ffdc9d;
+  font-size: .75rem;
+}
 .work-summary { flex: 1; margin-bottom: 12px; line-height: 1.45; }
 
 .testimonials .carousel {

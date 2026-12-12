@@ -35,6 +35,7 @@ export const experience = [
 export const projects = [
   {
     id: 'true-depth',
+    status: 'Coming soon',
     name: 'True Depth Capital',
     tags: 'Web Design, Development',
     url: 'https://truedepthcapital.ca/',
