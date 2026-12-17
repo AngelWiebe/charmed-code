@@ -12,6 +12,8 @@ for (const button of document.querySelectorAll('.print')) {
     const original = button.querySelector('.original')
     viewer.querySelector('.original')?.remove()
     if (original) photo.after(original.cloneNode(true))
+    // Safari doesn't focus clicked buttons. Give the dialog a return target.
+    button.focus({ preventScroll: true })
     viewer.showModal()
   })
 }

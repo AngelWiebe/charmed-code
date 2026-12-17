@@ -38,10 +38,20 @@ test('direct printing routes and quote request', async ({ page }) => {
   await fillQuote(page, 'Three tokens')
   const key = 'quotes/12345678-1234-1234-1234-123456789abc.stl'
   await mockTurnstile(page)
+  // WebKit omits File bodies from intercepted requests. Inspect the bytes in-page.
+  await page.evaluate(() => {
+    const originalFetch = window.fetch
+    window.fetch = async (url, options) => {
+      if (url === 'https://uploads.example/upload') {
+        window.uploadText = await new Response(options.body).text()
+      }
+      return originalFetch(url, options)
+    }
+  })
   let uploads = 0
   await page.route('https://uploads.example/upload', route => {
     uploads++
-    expect(route.request().postData()).toBe('solid token')
+    expect(route.request().method()).toBe('POST')
     expect(route.request().headers()['x-turnstile-token']).toBe('verified')
     return route.fulfill({ json: { key }, headers: { 'Access-Control-Allow-Origin': '*' } })
   })
@@ -58,6 +68,7 @@ test('direct printing routes and quote request', async ({ page }) => {
   } }).formData()
   expect(data.get('message')).toBe('Three tokens')
   expect(uploads).toBe(1)
+  expect(await page.evaluate(() => window.uploadText)).toBe('solid token')
   expect(data.get('Print file reference')).toBe(key)
   expect(data.has('attachment')).toBe(false)
   expect(request.postData()).not.toContain('solid token')
