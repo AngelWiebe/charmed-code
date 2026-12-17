@@ -142,6 +142,7 @@ test('the header fades to solid without moving its contents', async ({ page }) =
 test('Projects traces the crescent after smooth scrolling reaches the section', async ({ page }) => {
   await page.emulateMedia({ reducedMotion: 'no-preference' })
   await page.goto('/')
+  await page.evaluate(() => document.fonts.ready)
   const ornament = page.locator('.work-ornament')
   await expect(ornament.locator('.work-crescent-spark')).toHaveCount(0)
   await ornament.evaluate((element) => {

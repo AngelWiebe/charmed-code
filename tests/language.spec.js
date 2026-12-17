@@ -41,8 +41,11 @@ for (const width of [390, 1024, 1101, 1440]) {
     await page.keyboard.press('Escape')
 
     await page.reload()
+    await page.evaluate(() => document.fonts.ready)
     await expect(page.locator('html')).toHaveAttribute('lang', 'fr-CA')
-    await page.getByRole('button', { name: 'Politique de confidentialité' }).click()
+    const privacy = page.getByRole('button', { name: 'Politique de confidentialité' })
+    await privacy.evaluate(button => button.scrollIntoView({ block: 'center', behavior: 'instant' }))
+    await privacy.click()
     await expect(page.getByRole('heading', { name: '2. Renseignements recueillis' })).toBeVisible()
     await page.keyboard.press('Escape')
 
