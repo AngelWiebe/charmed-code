@@ -13,7 +13,11 @@ export default defineConfig({
   },
   webServer: {
     command: `npm run build && npm run preview -- --host 127.0.0.1 --port ${port} --strictPort`,
-    env: { SITE_ORIGIN: 'https://charmed-code.example' },
+    env: {
+      SITE_ORIGIN: 'https://charmed-code.example',
+      VITE_PRINT_UPLOAD_URL: 'https://uploads.example/upload',
+      VITE_PRINT_SITE_KEY: 'mock-key',
+    },
     url: baseURL,
     timeout: 60_000,
   },

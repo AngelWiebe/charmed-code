@@ -1,0 +1,184 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <meta name="theme-color" content="#10132e">
+  <title>%PRINT_TITLE%</title>
+  <meta name="description" content="%PRINT_DESCRIPTION%">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Charmed Code">
+  <meta property="og:locale" content="en_CA">
+  <meta property="og:title" content="%PRINT_TITLE%">
+  <meta property="og:description" content="%PRINT_DESCRIPTION%">
+  <meta property="og:url" content="%PRINT_URL%">
+  <meta property="og:image" content="%PRINT_IMAGE%">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Charmed Code custom 3D printing with a golden nozzle finishing a moonlit castle">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image:alt" content="A golden nozzle printing a moonlit castle">
+  <link rel="icon" href="/favicon.svg">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600&amp;family=Playfair+Display:ital,wght@0,500;1,500&amp;display=swap">
+  <link rel="stylesheet" href="/3d-printing/printing.css">
+</head>
+<body>
+  <header>
+    <img src="/src/assets/logo.webp" alt="Charmed Code">
+    <nav aria-label="3D printing">
+      <a href="#services">Services</a><a href="#gallery">Gallery</a><a href="#process">How it works</a>
+    </nav>
+    <a class="outline" href="#quote">Request a quote</a>
+  </header>
+  <main>
+    <section class="hero">
+      <div>
+        <small>✦ &nbsp; Custom 3D printing</small>
+        <h1>From pixels<br>to <em>pieces.</em></h1>
+        <p>Bring a tabletop treasure, a first prototype or a clever little fix to life, one layer at a time.</p>
+        <a class="button" href="#quote">Request a quote &nbsp; →</a>
+      </div>
+      <img src="/3d-printing/castle.svg" alt="A golden 3D printer nozzle finishes the tallest spire of a moonlit castle">
+    </section>
+    <section id="services">
+      <small>01 &nbsp; / &nbsp; Services</small>
+      <h2>What would you like to print?</h2>
+      <div class="grid">
+        <article><h3>Custom pieces</h3><p>Have a model picked out? Share a link and tell us the size and colour you have in mind.</p></article>
+        <article><h3>Prototypes</h3><p>Try a design in your hand. Tell us which dimensions matter and how the part needs to fit.</p></article>
+        <article><h3>Small batches</h3><p>Planning a set of tokens or matching gifts? Include the quantity and any variations in your request.</p></article>
+      </div>
+    </section>
+    <section id="gallery">
+      <small>02 &nbsp; / &nbsp; Gallery</small>
+      <h2>Recent prints</h2>
+      <p class="colour-note">All prints are available in a variety of colours. Tell us your favourite when you request a quote.</p>
+      <div class="gallery-row">
+        <article class="memorial" aria-labelledby="memorial-title" aria-roledescription="carousel">
+          <div class="slides">
+            <button type="button" class="print" aria-haspopup="dialog">
+              <img src="/3d-printing/gallery/cat.webp" alt="A cobalt cat profile with branching cutouts and long whiskers" loading="lazy">
+              <span>Cat portrait</span>
+              <small class="original cat" aria-label="Original photo: Tabby cat with a white muzzle" role="img">Original</small>
+            </button>
+            <button type="button" class="print" aria-haspopup="dialog">
+              <img src="/3d-printing/gallery/dog.webp" alt="Dark, shaggy dog face with a tree trunk and roots below its chin" loading="lazy">
+              <span>Shaggy dog portrait</span>
+              <small class="original tan" aria-label="Original photo: Small tan dog outdoors" role="img">Original</small>
+            </button>
+            <button type="button" class="print" aria-haspopup="dialog">
+              <img class="dark-backdrop" src="/3d-printing/gallery/silver-dog.webp" alt="Silver openwork dog with curling strands of fur and its tongue out" loading="lazy">
+              <span>Openwork dog portrait</span>
+              <small class="original grey" aria-label="Original photo: Grey and white dog with its tongue out" role="img">Original</small>
+            </button>
+            <button type="button" class="print" aria-haspopup="dialog">
+              <img src="/3d-printing/gallery/lavender-dog.webp" alt="Lavender dog in profile with pointed ears and a branching tree pattern" loading="lazy">
+              <span>Dog in profile</span>
+            </button>
+          </div>
+          <div class="caption">
+            <h3 id="memorial-title">Custom memorial ornaments</h3>
+            <div class="controls">
+              <button type="button" aria-label="Previous portrait">←</button>
+              <span aria-live="polite"></span>
+              <button type="button" aria-label="Next portrait">→</button>
+            </div>
+          </div>
+        </article>
+        <article class="rider-card" aria-labelledby="rider-title">
+          <button type="button" class="print" aria-haspopup="dialog">
+            <img src="/3d-printing/gallery/riders.webp" alt="Two printed ornaments of riders in cowboy hats and red shirts on white and grey horses" loading="lazy">
+            <span>Custom ornaments</span>
+            <small class="original riders" aria-label="Original photo: two riders in red shirts carrying flags on horseback" role="img">Original</small>
+          </button>
+          <div class="caption">
+            <h3 id="rider-title">Custom ornaments</h3>
+          </div>
+        </article>
+      </div>
+      <details>
+        <summary>Four novelty prints (explicit designs, gestures and language)</summary>
+        <div class="prints">
+          <button type="button" class="print" aria-haspopup="dialog">
+            <img src="/3d-printing/gallery/snowflake.webp" alt="Violet snowflake with six arms shaped like penises" loading="lazy">
+            <span>Dickflake</span>
+          </button>
+          <button type="button" class="print" aria-haspopup="dialog">
+            <img src="/3d-printing/gallery/black-ornament.webp" alt="Black snowflake formed from interlocking variations of “Fuck this”" loading="lazy">
+            <span>“Fuck this” snowflake</span>
+          </button>
+          <button type="button" class="print" aria-haspopup="dialog">
+            <img class="dark-backdrop" src="/3d-printing/gallery/white-ornament.webp" alt="White snowflake with explicit script lettering around the year 2026" loading="lazy">
+            <span>2026 keepsake</span>
+          </button>
+          <button type="button" class="print" aria-haspopup="dialog">
+            <img src="/3d-printing/gallery/octopus.webp" alt="Blue octopus giving the middle finger" loading="lazy">
+            <span>Cheeky octopus</span>
+          </button>
+        </div>
+      </details>
+      <dialog id="photo" aria-labelledby="photo-title">
+        <div class="policy-header">
+          <h3 id="photo-title"></h3>
+          <button type="button" aria-label="Close photo" autofocus>×</button>
+        </div>
+        <div class="enlargement"><img alt=""></div>
+      </dialog>
+      <script type="module" src="/3d-printing/gallery.js"></script>
+    </section>
+    <section id="process">
+      <small>03 &nbsp; / &nbsp; How it works</small>
+      <h2>From idea to finished print</h2>
+      <ol class="grid">
+        <li><h3>Describe your project</h3><p>Start with a description or a model link. Include your target date if you have one.</p></li>
+        <li><h3>Review the quote</h3><p>We’ll check what’s printable and discuss materials, cost and timing with you by email.</p></li>
+        <li><h3>Approve the print</h3><p>Once you approve the details, we’ll print your pieces and arrange how to get them to you.</p></li>
+      </ol>
+    </section>
+    <section id="quote">
+      <div>
+        <small>04 &nbsp; / &nbsp; Get in touch</small>
+        <h2>Request a quote</h2>
+        <p>Include the size, quantity, preferred colour and a link to your model if you have one.</p>
+        <p>Prefer email? <a href="mailto:info@charmedcode.ca">info@charmedcode.ca</a></p>
+      </div>
+      <form action="https://formspree.io/f/xppdrney" method="post">
+        <input type="hidden" name="_subject" value="3D printing quote request">
+        <label>Name<input name="name" autocomplete="name" required pattern=".*\S.*"></label>
+        <label>Email<input type="email" name="email" autocomplete="email" required></label>
+        <label>Project details<textarea name="message" rows="5" required></textarea></label>
+        <div id="upload" hidden>
+          <label for="attachment">Model or reference image (optional)</label>
+          <input id="attachment" type="file" disabled accept=".stl,.3mf,.obj,.step,.stp,.jpg,.jpeg,.png" aria-describedby="file-help">
+          <p id="file-help">STL, 3MF, OBJ, STEP, STP, JPG or PNG · 25 MB max</p>
+          <button type="button" hidden id="remove">Remove file</button>
+          <div id="verification"></div>
+        </div>
+        <button class="button">Send quote request</button>
+        <div role="status"></div>
+      </form>
+      <script type="module" src="/3d-printing/quote.js"></script>
+    </section>
+  </main>
+  <footer>
+    <span>✦ &nbsp; Charmed Code</span>
+    <a href="#privacy" aria-haspopup="dialog" aria-controls="privacy">Privacy Policy</a>
+  </footer>
+  <dialog id="privacy" aria-labelledby="privacy-title">
+    <div class="policy-header">
+      <h2 id="privacy-title">Privacy Policy</h2>
+      <button type="button" aria-label="Close privacy policy" autofocus>×</button>
+    </div>
+    <div class="policy-body">
+      <h3>Quote requests</h3>
+      <p>Charmed Code, operated by 2734539 Alberta Ltd., uses your name, email address and project details to assess your print, prepare a quote and follow up with you. Formspree processes these details, including any links you share.</p>
+      <h3>Optional files</h3>
+      <p>When uploads are enabled, Cloudflare Turnstile checks for automated submissions. Cloudflare R2 stores your file privately. Formspree receives a reference that lets us find the file in our account.</p>
+      <p>The file uploads before the quote is sent. If delivery fails, the file may still be stored. Please share only files and information needed for your quote.</p>
+      <h3>Privacy questions</h3>
+      <p>To ask about your information or request a correction or deletion, email <a href="mailto:info@charmedcode.ca">info@charmedcode.ca</a>.</p>
+    </div>
+  </dialog>
+</body>
+</html>

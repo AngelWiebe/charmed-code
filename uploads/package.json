@@ -1,0 +1,1 @@
+{"name":"charmed-print-uploads","private":true,"type":"module","scripts":{"dev":"wrangler dev --local --env local","deploy":"wrangler deploy"},"devDependencies":{"wrangler":"^4.173.1"}}

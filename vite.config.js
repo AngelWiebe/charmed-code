@@ -14,6 +14,8 @@ function readSiteOrigin(value) {
 }
 
 const siteOrigin = readSiteOrigin(process.env.SITE_ORIGIN)
+const printingPath = '3d-printing'
+const printingEntry = printingPath + '/index.html'
 
 function localizeHtml(html, base, locale) {
   const home = siteOrigin + languagePath(base, 'en')
@@ -33,6 +35,7 @@ function localizeHtml(html, base, locale) {
     DESCRIPTION: description,
     IMAGE_ALT: imageAlt,
     SOCIAL_LOCALE: socialLocale,
+    OTHER_LOCALE: Object.values(locales).find(page => page.socialLocale !== socialLocale).socialLocale,
   }
   return html.replace(/%([A-Z_]+)%/g, (token, key) => values[key] ?? token)
 }
@@ -47,7 +50,14 @@ function seoOrigin() {
       outDir = path.resolve(config.root, config.build.outDir)
       base = config.base
     },
-    transformIndexHtml(html, { server, originalUrl }) {
+    transformIndexHtml(html, { server, originalUrl, filename }) {
+      if (filename === path.resolve(printingEntry)) {
+        return html
+          .replaceAll('%PRINT_URL%', siteOrigin + base + printingPath + '/')
+          .replaceAll('%PRINT_IMAGE%', siteOrigin + base + 'printing-preview.jpg')
+          .replaceAll('%PRINT_TITLE%', 'Custom 3D Printing in Alberta | Charmed Code')
+          .replaceAll('%PRINT_DESCRIPTION%', 'Request a quote for custom 3D printing in Alberta. Explore personalized pet memorials, horse and rider ornaments, prototypes and small batches.')
+      }
       if (!server) return html
       const pathname = originalUrl?.split('?')[0]
       return localizeHtml(html, base, languageAt(base, pathname))
@@ -124,6 +134,23 @@ function prerenderHome() {
   }
 }
 
+// Match directory-index hosting for direct visits without a trailing slash.
+function printingRoute(server) {
+  server.middlewares.use((req, res, next) => {
+    const route = server.config.base + printingPath
+    if (req.url.split('?')[0] === route) {
+      req.url = req.url.replace(route, route + '/')
+    }
+    next()
+  })
+}
+
 export default defineConfig({
-  plugins: [react(), seoOrigin(), prerenderHome()],
+  build: { rollupOptions: { input: ['index.html', printingEntry] } },
+  plugins: [
+    { name: 'printing-route', configureServer: printingRoute, configurePreviewServer: printingRoute },
+    react(),
+    seoOrigin(),
+    prerenderHome(),
+  ],
 })

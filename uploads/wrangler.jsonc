@@ -1,0 +1,14 @@
+{
+  "name": "charmed-print-uploads",
+  "main": "worker.js",
+  "compatibility_date": "2025-09-01",
+  "workers_dev": true,
+  "r2_buckets": [{ "binding": "FILES", "bucket_name": "charmed-print-quotes" }],
+  "env": {
+    "local": {
+      "workers_dev": false,
+      "vars": { "EMULATOR": "true" },
+      "r2_buckets": [{ "binding": "FILES", "bucket_name": "local-quotes" }]
+    }
+  }
+}

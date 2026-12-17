@@ -15,6 +15,7 @@
     <meta property="og:type" content="website" />
     <meta property="og:site_name" content="Charmed Code" />
     <meta property="og:locale" content="%SOCIAL_LOCALE%" />
+    <meta property="og:locale:alternate" content="%OTHER_LOCALE%" />
     <meta property="og:title" content="%TITLE%" />
     <meta
       property="og:description"
@@ -39,6 +40,8 @@
       {
         "@context": "https://schema.org",
         "@type": "Organization",
+        "@id": "%ENGLISH_URL%#organization",
+        "email": "info@charmedcode.ca",
         "name": "Charmed Code",
         "legalName": "2734539 Alberta Ltd.",
         "description": "%DESCRIPTION%",
@@ -53,6 +56,30 @@
         },
         "url": "%ENGLISH_URL%",
         "image": "%OG_IMAGE%"
+      }
+    </script>
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "WebSite",
+        "@id": "%ENGLISH_URL%#website",
+        "name": "Charmed Code",
+        "url": "%ENGLISH_URL%",
+        "inLanguage": ["en", "fr-CA"],
+        "publisher": { "@id": "%ENGLISH_URL%#organization" }
+      }
+    </script>
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "WebPage",
+        "@id": "%CANONICAL%#webpage",
+        "url": "%CANONICAL%",
+        "name": "%TITLE%",
+        "description": "%DESCRIPTION%",
+        "inLanguage": "%LANGUAGE%",
+        "isPartOf": { "@id": "%ENGLISH_URL%#website" },
+        "about": { "@id": "%ENGLISH_URL%#organization" }
       }
     </script>
     <link rel="preconnect" href="https://fonts.googleapis.com" />

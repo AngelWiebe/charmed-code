@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 530" fill="none">
+  <defs>
+    <linearGradient id="wall">
+      <stop stop-color="#7edbfb"/><stop offset=".23" stop-color="#c6e6ff"/><stop offset=".55" stop-color="#baacff"/><stop offset=".88" stop-color="#8b72e2"/><stop offset="1" stop-color="#654fb8"/>
+    </linearGradient>
+    <linearGradient id="roof">
+      <stop stop-color="#4779ce"/><stop offset=".23" stop-color="#7dcfff"/><stop offset=".5" stop-color="#8b86f5"/><stop offset=".8" stop-color="#7451cf"/><stop offset="1" stop-color="#412c91"/>
+    </linearGradient>
+    <linearGradient id="gold">
+      <stop stop-color="#b17439"/><stop offset=".32" stop-color="#ffedb8"/><stop offset=".68" stop-color="#eab561"/><stop offset="1" stop-color="#995426"/>
+    </linearGradient>
+    <radialGradient id="glow">
+      <stop stop-color="#b5a0ff" stop-opacity=".7"/><stop offset="1" stop-color="#9871ff" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="fire">
+      <stop stop-color="white"/><stop offset=".32" stop-color="#ffdc81" stop-opacity=".8"/><stop offset="1" stop-color="#ffc477" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="layers" width="4" height="4" patternUnits="userSpaceOnUse">
+      <path d="M0 .6H4" stroke="#fff" stroke-opacity=".34"/>
+      <path d="M0 3H4" stroke="#393189" stroke-opacity=".24"/>
+    </pattern>
+    <path id="star" d="M0-15Q1-1 11 0Q1 1 0 15Q-1 1-11 0Q-1-1 0-15" fill="#ffe7ac"/>
+    <g id="window">
+      <path d="M-6 0V-14Q-6-21 0-25Q6-21 6-14V0Z" fill="#524188" stroke="#e5d9ff" stroke-width="1.4"/>
+      <path d="M-3.5-2V-14Q-3.5-19 0-21Q3.5-19 3.5-14V-2Z" fill="#ffe39d"/>
+    </g>
+    <g id="tower">
+      <path d="M-30 87H30V222Q0 232-30 222Z" fill="url(#wall)"/>
+      <path d="M-30 87H30V222Q0 232-30 222Z" fill="url(#layers)"/>
+      <path d="M-30 94Q0 105 30 94V109Q0 119-30 109Z" fill="#50389e" opacity=".45"/>
+      <path d="M-36 87H36V98Q0 110-36 98Z" fill="url(#wall)" stroke="#dcd6ff"/>
+      <path id="spire" d="M0 0Q-18 68-43 87Q0 104 43 87Q18 68 0 0Z" fill="url(#roof)" stroke="#c4c7ff"/>
+      <path d="M0 0Q-18 68-43 87Q0 104 43 87Q18 68 0 0Z" fill="url(#layers)"/>
+      <path d="M0 0Q-6 63-22 93M0 0Q6 63 22 93" stroke="#ceeaff" opacity=".65"/>
+      <path d="M-43 87Q0 104 43 87" stroke="#ffe0a0" stroke-width="2"/>
+      <circle r="3.6" fill="#ffdb8a"/>
+      <use href="#window" y="148"/>
+      <path d="M-30 202Q0 211 30 202M-30 211Q0 220 30 211" stroke="#dad2ff" stroke-width="3"/>
+    </g>
+  </defs>
+  <circle cx="280" cy="270" r="248" fill="url(#glow)"/>
+  <g stroke="#f5cf86">
+    <circle cx="280" cy="260" r="210" stroke-width="3" stroke-dasharray="1 7" opacity=".6"/>
+    <circle cx="280" cy="260" r="199" opacity=".45"/>
+    <ellipse cx="280" cy="433" rx="182" ry="34" opacity=".65"/>
+    <ellipse cx="280" cy="433" rx="153" ry="24" opacity=".45"/>
+  </g>
+  <path d="M197 112A48 48 0 1 0 228 190A52 52 0 0 1 197 112" fill="#ffdc90"/>
+  <g fill="#fff1c8">
+    <circle cx="240" cy="104" r="2"/><circle cx="117" cy="229" r="2"/>
+    <circle cx="385" cy="153" r="2"/><circle cx="440" cy="204" r="2"/>
+    <circle cx="227" cy="179" r="1.6"/><circle cx="148" cy="359" r="2"/>
+  </g>
+  <use href="#star" x="98" y="173"/><use href="#star" x="412" y="127"/>
+  <use href="#star" x="461" y="328"/><use href="#star" x="128" y="401"/>
+  <use href="#star" x="280" y="470"/><use href="#star" x="213" y="146"/>
+  <ellipse cx="280" cy="422" rx="143" ry="23" fill="#1e194d" stroke="#9479f7" stroke-width="3"/>
+  <ellipse cx="280" cy="414" rx="143" ry="23" fill="url(#roof)" stroke="#c3eeff" stroke-width="2"/>
+  <use href="#tower" transform="translate(230 195) scale(.89)"/>
+  <use href="#tower" transform="translate(352 173) scale(.99)"/>
+  <use href="#tower" transform="translate(289 136) scale(1.16)"/>
+  <path id="curtain" d="M183 327H205V316H220V327H236V316H251V327H309V316H324V327H340V316H355V327H377V416Q280 437 183 416Z" fill="url(#wall)"/>
+  <path d="M183 338H377V416Q280 437 183 416Z" fill="url(#layers)"/>
+  <path d="M184 337H376M184 407Q280 425 376 407" stroke="#6c58bc" stroke-width="4"/>
+  <use href="#tower" transform="translate(178 239) scale(.83 .79)"/>
+  <use href="#tower" transform="translate(382 239) scale(.83 .79)"/>
+  <use href="#window" x="228" y="381"/><use href="#window" x="332" y="381"/>
+  <path d="M245 426V335L280 301L315 335V426Q280 433 245 426Z" fill="url(#wall)" stroke="#d5d9ff"/>
+  <path d="M245 426V335L280 301L315 335V426Q280 433 245 426Z" fill="url(#layers)"/>
+  <path d="M236 339L280 293L324 339H310L280 309L250 339Z" fill="url(#roof)" stroke="#fce1a8"/>
+  <path d="M258 427V389Q258 371 280 359Q302 371 302 389V427Z" fill="#362771" stroke="#fff0bf" stroke-width="3"/>
+  <path d="M265 427V391Q265 378 280 369Q295 378 295 391V427Z" fill="url(#gold)"/>
+  <path d="M280 370V427M265 399H295" stroke="#935930"/>
+  <use href="#star" x="280" y="338"/>
+  <!-- Filament feeds through the brass hot end to the highest spire. -->
+  <path d="M289 32C289 3 342 12 370 39S430 76 449 44" stroke="#f5c57f" stroke-width="4" stroke-linecap="round"/>
+  <g fill="url(#gold)" stroke="#f3cd89">
+    <path d="M278 29H300V78H278Z"/>
+    <rect x="260" y="32" width="58" height="8" rx="3"/>
+    <rect x="260" y="46" width="58" height="8" rx="3"/>
+    <rect x="260" y="60" width="58" height="8" rx="3"/>
+    <rect x="252" y="74" width="74" height="27" rx="4"/>
+    <path d="M266 101H312L295 122H283Z"/>
+  </g>
+  <path d="M289 122V136" stroke="#fff4c4" stroke-width="3"/>
+  <circle cx="289" cy="136" r="26" fill="url(#fire)"/>
+  <use href="#star" x="289" y="136"/>
+</svg>
