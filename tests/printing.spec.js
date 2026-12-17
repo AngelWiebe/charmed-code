@@ -243,6 +243,7 @@ test.describe('quote safeguards', () => {
       await fillQuote(page, 'Keep this draft')
       await file.setInputFiles({ name, mimeType: 'application/octet-stream', buffer: Buffer.alloc(size) })
       expect(await file.evaluate(input => input.validationMessage)).toContain(error)
+      await expect(page.getByRole('status')).toContainText(error)
       await expect(page.locator('#turnstile-script')).toHaveCount(0)
       await page.getByRole('button', { name: 'Remove file' }).click()
       await expect(file).toBeFocused()

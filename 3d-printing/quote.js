@@ -51,7 +51,8 @@ function updateAttachment() {
   } else if (selected?.size > 25_000_000) {
     file.setCustomValidity('Choose a file up to 25 MB or share a link instead.')
   }
-  if (file.reportValidity() && selected) prepareVerification()
+  if (!file.validity.valid) status.textContent = file.validationMessage
+  else if (selected) prepareVerification()
 }
 
 file.addEventListener('change', updateAttachment)

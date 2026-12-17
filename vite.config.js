@@ -51,7 +51,7 @@ function seoOrigin() {
       base = config.base
     },
     transformIndexHtml(html, { server, originalUrl, filename }) {
-      if (filename === path.resolve(printingEntry)) {
+      if (path.resolve(filename) === path.resolve(printingEntry)) {
         return html
           .replaceAll('%PRINT_URL%', siteOrigin + base + printingPath + '/')
           .replaceAll('%PRINT_IMAGE%', siteOrigin + base + 'printing-preview.jpg')
